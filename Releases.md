@@ -1,6 +1,5 @@
 These are the latest builds for the following versions of Minecraft and various mod loaders.
 
-{{TODO: Fill in versions}}
 
 | Minecraft | Prometheus with Fabric | Prometheus with Forge | Prometheus with NeoForge |
 | --------- | ---------------------- | --------------------- | ------------------------ |
