@@ -1,1 +1,1 @@
-Welcome to the minecraft-prometheus-exporter wiki!
+See [Releases](Releases) for a list of builds.
