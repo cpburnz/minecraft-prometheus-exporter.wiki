@@ -13,7 +13,7 @@ These are the latest builds for the following versions of Minecraft and various 
 | 1.18.2    | TODO | [1.2.0 for Forge 40.2.0][1.18.2-forge-1.2.0] |  |
 | 1.19.2    | TODO | [1.2.1 for Forge 43.0.0][1.19.2-forge-1.2.1] |  |
 | 1.19.3    |  | [1.2.0 for Forge 44.1.0][1.19.3-forge-1.2.0] |  |
-| 1.19.4    | TODO |  |  |
+| 1.19.4    | [1.2.1 for Fabric 0.87.0][1.19.4-fabric-1.2.1] |  |  |
 | 1.20.1    | [1.2.1 for Fabric 0.92.0][1.20.1-fabric-1.2.1] | [1.2.1 for Forge 47.0.0][1.20.1-forge-1.2.1] |  |
 | 1.20.2    |  | [1.2.1 for Forge 48.1.0][1.20.2-forge-1.2.1] |  |
 | 1.20.4    | [1.2.1 for Fabric 0.97.0][1.20.4-fabric-1.2.1] | [1.2.1 for Forge 49.1.0][1.20.4-forge-1.2.1] | [1.2.1 for NeoForge 20.4.0][1.20.4-neoforge-1.2.1] |
@@ -30,6 +30,7 @@ These are the latest builds for the following versions of Minecraft and various 
 [1.18.2-forge-1.2.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.18.2-forge-1.2.0
 [1.19.2-forge-1.2.1]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.19.2-forge-1.2.1
 [1.19.3-forge-1.2.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.19.3-forge-1.2.0
+[1.19.4-fabric-1.2.1]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.19.4-fabric-1.2.1
 [1.20.1-fabric-1.2.1]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.20.1-fabric-1.2.1
 [1.20.1-forge-1.2.1]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.20.1-forge-1.2.1
 [1.20.2-forge-1.2.1]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.20.2-forge-1.2.1
