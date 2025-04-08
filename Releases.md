@@ -21,7 +21,7 @@ These are the latest builds for the following versions of Minecraft and various 
 | 1.21.0    | [1.2.1 for Fabric 0.102.0][1.21.0-fabric-1.2.1] | [1.2.1 for Forge 51.0.0][1.21.0-forge-1.2.1] |  |
 | 1.21.1    | [1.2.1 for Fabric 0.103.0][1.21.1-fabric-1.2.1] | [1.2.1 for Forge 52.0.0][1.21.1-forge-1.2.1] | [1.2.1 for NeoForge 21.1.0][1.21.1-neoforge-1.2.1] |
 | 1.21.4    | [1.2.1 for Fabric 0.115.0][1.21.4-fabric-1.2.1] | [1.2.1 for Forge 54.0.0][1.21.4-forge-1.2.1] | [1.2.1 for NeoForge 21.4.0][1.21.4-neoforge-1.2.1] |
-| 1.21.4    | [1.2.1 for Fabric 0.119.0][1.21.5-fabric-1.2.1] |  |  |
+| 1.21.5    | [1.2.1 for Fabric 0.119.0][1.21.5-fabric-1.2.1] |  |  |
 
 
 [1.7.10-forge-1.1.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.7.10-forge-1.1.0
