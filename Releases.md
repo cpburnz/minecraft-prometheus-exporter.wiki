@@ -3,7 +3,7 @@ These are the latest builds for the following versions of Minecraft and various 
 
 | Minecraft | Prometheus with Fabric | Prometheus with Forge | Prometheus with NeoForge |
 | --------- | ---------------------- | --------------------- | ------------------------ |
-| 1.7.10    |  | [1.1.0 for Forge 10.13.4][1.7.10-forge-1.1.0] |  |
+| 1.7.10    |  | [1.3.0 for Forge 10.13.0][1.7.10-forge-1.3.0] |  |
 | 1.12.2    |  | [1.0.0 for Forge 14.23.0][1.12.2-forge-1.0.0] |  |
 | 1.14.4    | TODO | [0.3.0 for Forge 28.1.0][1.14.4-forge-0.3.0] |  |
 | 1.15.2    | TODO | [0.3.1 for Forge 21.2.0][1.15.2-forge-0.3.1] |  |
@@ -26,7 +26,7 @@ These are the latest builds for the following versions of Minecraft and various 
 | 1.21.8    | [1.2.1 for Fabric 0.130.0][1.21.8-fabric-1.2.1] | [1.2.1 for Forge 58.0.0][1.21.8-forge-1.2.1] | [1.2.1 for NeoForge 21.8.0][1.21.8-neoforge-1.2.1] |
 
 
-[1.7.10-forge-1.1.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.7.10-forge-1.1.0
+[1.7.10-forge-1.3.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.7.10-forge-1.3.0
 [1.12.2-forge-1.0.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/1.12.2-forge-1.0.0
 [1.14.4-forge-0.3.0]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/v0.3.0
 [1.15.2-forge-0.3.1]: https://github.com/cpburnz/minecraft-prometheus-exporter/releases/tag/v0.3.1
